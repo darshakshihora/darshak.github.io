@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed-variant": "#613f24",
+                    "secondary-container": "#fecaa5",
+                    "on-primary": "#ffffff",
+                    "surface-container-highest": "#efe0cd",
+                    "primary": "#331917",
+                    "surface-container-low": "#fff2e2",
+                    "surface-container-high": "#f5e6d3",
+                    "primary-fixed": "#ffdad6",
+                    "inverse-primary": "#e8bcb7",
+                    "on-surface-variant": "#504443",
+                    "on-primary-fixed-variant": "#5e3f3b",
+                    "background": "#fff8f3",
+                    "on-error": "#ffffff",
+                    "tertiary": "#331a00",
+                    "on-secondary": "#ffffff",
+                    "on-surface": "#221a0f",
+                    "surface-dim": "#e6d8c5",
+                    "surface-bright": "#fff8f3",
+                    "on-secondary-fixed": "#2f1501",
+                    "surface": "#fff8f3",
+                    "surface-container": "#fbecd9",
+                    "secondary": "#7c5639",
+                    "tertiary-container": "#4e2e08",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#795336",
+                    "outline": "#827472",
+                    "secondary-fixed": "#ffdcc4",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#2c1600",
+                    "tertiary-fixed": "#ffdcbd",
+                    "on-tertiary-container": "#c49566",
+                    "on-primary-container": "#be9590",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#623f18",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#d4c3c0",
+                    "surface-variant": "#efe0cd",
+                    "primary-fixed-dim": "#e8bcb7",
+                    "on-primary-fixed": "#2d1512",
+                    "on-background": "#221a0f",
+                    "inverse-surface": "#372f22",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#feefdb",
+                    "tertiary-fixed-dim": "#f0bd8b",
+                    "secondary-fixed-dim": "#efbc98",
+                    "primary-container": "#4b2e2b",
+                    "surface-tint": "#785652"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fff8f3]/70 dark:bg-[#221a0f]/70 backdrop-blur-xl">
+<nav class="flex justify-between items-center px-8 h-20 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#4b2e2b] dark:text-[#f5e6d3] cursor-pointer">menu</span>
+</div>
+<h1 class="text-2xl font-bold tracking-tighter text-[#4b2e2b] dark:text-[#f5e6d3] font-headline uppercase tracking-widest">The Moon Cafe</h1>
+<div class="flex items-center gap-6">
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#827472] hover:text-[#4b2e2b] transition-colors duration-300 font-label text-sm" href="#">Home</a>
+<a class="text-[#827472] hover:text-[#4b2e2b] transition-colors duration-300 font-label text-sm" href="#">Menu</a>
+<a class="text-[#4b2e2b] dark:text-[#f5e6d3] border-b-2 border-[#4b2e2b] pb-1 font-label text-sm" href="#">About</a>
+<a class="text-[#827472] hover:text-[#4b2e2b] transition-colors duration-300 font-label text-sm" href="#">Gallery</a>
+</div>
+<span class="material-symbols-outlined text-[#4b2e2b] dark:text-[#f5e6d3] cursor-pointer">shopping_bag</span>
+</div>
+</nav>
+</header>
+<main class="pt-24 pb-32">
+<!-- Hero Story Section -->
+<section class="px-6 py-12 md:py-24 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Interior of a cozy cafe with warm wood tones, soft ambient lighting, and steam rising from a ceramic cup on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC9OVRprZG7D6nLxLOgHiu_HOo-kgRDImfBWsH0reKPGDWWYUq6A7lgaafDaUQUcTYClSpReqGYCgUnqh7YJUPylS9jI2vHBUaN1wIEUoCHRfZm1-S6fzKRN0ZDbPXF8DWQ_o-Zs_Wq0RLmNZKrgZVQ2tVyFi5IMYXer_bU3RcbUKm131H_iXS_rvWw5YN0Jgfldf2XyyM-VYAzCPM7z_d23Rl1PtizWdqdvVVV7lZD0ZuT47gObtwuwwyBS_-8mvS-CVzHU-25YQw"/>
+</div>
+<!-- Overlapping organic card -->
+<div class="absolute -bottom-8 -right-4 md:-right-12 bg-surface-container-low p-8 rounded-xl shadow-xl max-w-xs hidden md:block">
+<p class="font-headline italic text-secondary text-lg leading-relaxed">
+                            "Where every cup tells a story of moonlight and quiet moments."
+                        </p>
+</div>
+</div>
+<div class="lg:col-span-5 space-y-8">
+<div class="space-y-4">
+<span class="text-secondary font-label tracking-[0.2em] uppercase text-xs">Our Story</span>
+<h2 class="text-4xl md:text-6xl font-headline text-primary leading-tight">A Sanctuary for the Soul</h2>
+</div>
+<p class="text-lg text-on-surface-variant leading-relaxed font-body">
+                        The Moon Cafe is a warm corner where coffee meets comfort. From peaceful mornings to cozy evenings, we serve moments that feel like home. We believe in the ritual of the slow pour, the comfort of a worn armchair, and the magic that happens when the world slows down.
+                    </p>
+<div class="flex gap-4 pt-4">
+<button class="bg-primary-container text-on-primary px-8 py-4 rounded-full font-label font-semibold text-sm hover:opacity-90 transition-all">Explore Menu</button>
+<button class="bg-surface-variant/50 text-on-surface px-8 py-4 rounded-full font-label font-semibold text-sm border border-outline-variant/15 hover:bg-surface-variant transition-all">Our Space</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Values Section (Tonal Shift) -->
+<section class="bg-surface-container-low py-20 px-6">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center space-y-4 p-8">
+<span class="material-symbols-outlined text-4xl text-secondary">eco</span>
+<h3 class="font-headline text-xl text-primary">Ethical Beans</h3>
+<p class="text-on-surface-variant text-sm">Directly sourced, roasted with intention to preserve every note of flavor.</p>
+</div>
+<div class="text-center space-y-4 p-8">
+<span class="material-symbols-outlined text-4xl text-secondary">auto_awesome</span>
+<h3 class="font-headline text-xl text-primary">Quiet Atmosphere</h3>
+<p class="text-on-surface-variant text-sm">Designed as a digital detox zone where conversations flow naturally.</p>
+</div>
+<div class="text-center space-y-4 p-8">
+<span class="material-symbols-outlined text-4xl text-secondary">bakery_dining</span>
+<h3 class="font-headline text-xl text-primary">Artisan Fare</h3>
+<p class="text-on-surface-variant text-sm">Hand-crafted pastries baked daily in our small celestial kitchen.</p>
+</div>
+</div>
+</section>
+<!-- Gallery Section: Asymmetric Bento Grid -->
+<section class="px-6 py-24 max-w-7xl mx-auto">
+<div class="mb-16 text-center space-y-4">
+<span class="text-secondary font-label tracking-[0.2em] uppercase text-xs">Visual Journal</span>
+<h2 class="text-4xl font-headline text-primary">Captured Moments</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 auto-rows-[200px] md:auto-rows-[300px] gap-4 md:gap-6">
+<!-- Large Featured -->
+<div class="col-span-2 row-span-2 group relative overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of a latte with intricate heart art sitting on a marble table with soft golden hour light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvqca9nwQTI5ZjR7K1nopBVqnknvyhqvgwFjLQgMuJYGAZ0vz1pNNH2corNYaLK4FzjgX1egIQa7IYh45L0V0DRGBeKgl5yFGd-Pdse62Vtwt2EcEBy6xZUPCzbDG-kbfemGF45eF2Whn4IVRkFyLJU5FKbx7MSXhadKDTHCYu79IR-p530o1qx4NWenq3jqA8RxxWWUDkuKsjbC5xSmOfRFnoso9fhDIS0saTt0C_WHbs39iEl46yruI6X2Xo3WdnVUfLT15x6aY"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<p class="text-white font-label text-sm tracking-widest uppercase">Morning Rituals</p>
+</div>
+</div>
+<!-- Vertical -->
+<div class="col-span-1 row-span-2 group relative overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Aesthetic vertical shot of a minimalist cafe corner with a velvet green chair and a small side table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK4TzFccfflzolXmSOlny5hyGnDUtEcbSdjVS0iyybPZHeD6tSzWszSXpX0X5FgD7kykD2SSJexp6RnAaSgvx9bcQspPDq9rujAsAhQsggbC0D1J-Upk2MzCkJVCnA-1LISb_kdCTelxD8_jDSFN_x2pGrbyG9vnoagupXp828QAqOXJNZnO0k9dswh6TadqRLUQ_UF8ebLDruu75Lbku4Vu-fTej72VG4ZgymZI1YxUmXwwMquBNHb_j_bcnuv9pZKafTl5QdPjg"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<!-- Top Right -->
+<div class="col-span-1 row-span-1 group relative overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Overhead shot of artisanal pastries on a ceramic plate with a sprig of dried lavender" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp72XmCdaWq--pG0JuoLZyxK_DMOKq5f4xPlJ1fUTnROJdg21W2z3ZWGx7UIpkY8tNjvB_27yGP405FOTGQl59wDzIZr60i5gy31x438LB_rb1QI8XJOocDUomx2tJqCuT9BAbI3uwQrCtRc7ILu1QXK8HxK8yIj952rnUAtZOpAaoCogDSm1A52MOY_vmUv1YmVAEqC3jk3dpiSbrTJd-XzJsvGgbFH644y4WAJ6Eb-Yvon-WfjFZtKYKkzgQqGf6z52jP4u9Aj4"/>
+</div>
+<!-- Bottom Right -->
+<div class="col-span-1 row-span-1 group relative overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Soft focused image of a vintage espresso machine brewing coffee in a dimly lit, warm environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsR2kdls8wY05eKv_ES94tl4Xt7C9nl4W6JS0YxOUWOyvxlYj9slO9YH4bGsRtW-UTjtYGr873yjNkaZ06Xo7m5L9k3Zh1VVcyloNjTJtdMlC6gpHrVJZh_b0_YGJwI2NmJ-o8AKPSpuIpCBFWZlGgjzvm0oDUr2FMALkCCdWykU9Vb1zUoCSNSfbVg4MON48Evcef3HdV9BJXcvVch_QwPx67vANsq3pz0xRWNvjziHUESy84O6o-RXpWnIFq-Lapw3TiefRDaqM"/>
+</div>
+<!-- Wide Bottom -->
+<div class="col-span-2 row-span-1 md:col-span-4 group relative overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Wide shot of the cafe storefront at night with warm lights glowing through large glass windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzgGEWlaLLaFKVNcK46tHbBX-azzCw_A61D2EQucCa9yEKFZJy9A-oN7pujYcfauELbV9KxbUHm_DQrOhduH5q76wtz7V9E9oSJyMQuUs-nVkiMCvumdhWW0wRrhTm13jHTRGPg6tMSZMh3I5w9PScchC-C5WuwiSqwKPo0u9EojBguXLdNVzwK_RmiDhNRG9JIZtgBxpKn7Ti_hjBW_ToUPiB6-y8LbPb4oKreMygq2KuZPO6P2D-50219VqrSv0EjBF2AAk-5YE"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-20 bg-[#4b2e2b] dark:bg-[#1a0f0e]">
+<div class="w-full py-16 px-8 flex flex-col md:flex-row justify-between gap-12 max-w-7xl mx-auto">
+<div class="max-w-md">
+<span class="text-3xl font-bold text-[#f5e6d3] mb-4 block font-headline uppercase tracking-widest">The Moon Cafe</span>
+<p class="text-[#d4c3c0] font-noto-serif text-sm leading-relaxed mb-8">
+                    Creating a digital and physical sanctuary for those who appreciate the finer, slower moments in life. Join our celestial community.
+                </p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[#f5e6d3] cursor-pointer">public</span>
+<span class="material-symbols-outlined text-[#f5e6d3] cursor-pointer">mail</span>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+<div class="space-y-4">
+<h4 class="text-[#f5e6d3] font-label font-bold text-xs uppercase tracking-widest">Explore</h4>
+<ul class="space-y-2">
+<li><a class="text-[#d4c3c0] hover:text-[#ffffff] transition-all text-sm font-label" href="#">Our Beans</a></li>
+<li><a class="text-[#d4c3c0] hover:text-[#ffffff] transition-all text-sm font-label" href="#">Workshops</a></li>
+<li><a class="text-[#d4c3c0] hover:text-[#ffffff] transition-all text-sm font-label" href="#">Gift Cards</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-[#f5e6d3] font-label font-bold text-xs uppercase tracking-widest">Social</h4>
+<ul class="space-y-2">
+<li><a class="text-[#d4c3c0] hover:text-[#ffffff] transition-all text-sm font-label" href="#">Instagram</a></li>
+<li><a class="text-[#d4c3c0] hover:text-[#ffffff] transition-all text-sm font-label" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div class="space-y-4 col-span-2 md:col-span-1">
+<h4 class="text-[#f5e6d3] font-label font-bold text-xs uppercase tracking-widest">Legal</h4>
+<ul class="space-y-2">
+<li><a class="text-[#d4c3c0] hover:text-[#ffffff] transition-all text-sm font-label" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="border-t border-[#f5e6d3]/10 py-8 px-8 text-center">
+<p class="text-[#d4c3c0] font-noto-serif text-xs">© 2024 The Moon Cafe. All rights reserved.</p>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#fff8f3]/80 dark:bg-[#221a0f]/80 backdrop-blur-2xl shadow-[0_-4px_24px_0_rgba(34,26,15,0.04)] rounded-t-[3rem] z-50">
+<a class="flex flex-col items-center justify-center text-[#827472] p-2" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-plus-jakarta-sans text-[10px] font-medium tracking-wide">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#827472] p-2" href="#">
+<span class="material-symbols-outlined mb-1">restaurant_menu</span>
+<span class="font-plus-jakarta-sans text-[10px] font-medium tracking-wide">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#4b2e2b] text-[#ffffff] rounded-full px-5 py-2" href="#">
+<span class="material-symbols-outlined mb-1">info</span>
+<span class="font-plus-jakarta-sans text-[10px] font-medium tracking-wide">About</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#827472] p-2" href="#">
+<span class="material-symbols-outlined mb-1">photo_library</span>
+<span class="font-plus-jakarta-sans text-[10px] font-medium tracking-wide">Gallery</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#827472] p-2" href="#">
+<span class="material-symbols-outlined mb-1">dark_mode</span>
+<span class="font-plus-jakarta-sans text-[10px] font-medium tracking-wide">Contact</span>
+</a>
+</nav>
+</body></html>
